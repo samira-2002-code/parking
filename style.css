@@ -1,0 +1,77 @@
+body{
+   background-image: url(pexels-jose-espinal-373059-1000633.jpg);
+   background-size: cover;
+     font-family: "Cabin", sans-serif;
+}
+#car{
+ 
+    color: azure;
+   justify-content: center;
+   width:fit-content;
+   background-color:  #f48fb1d4;
+   border-radius: 8px;
+   margin: 10px auto;
+
+  
+  
+}
+#content{
+   background-color:aliceblue;
+   justify-content:start;
+   width: fit-content;
+   border-radius: 8px;
+   color: #f48fb1d4;
+  margin: 10px auto;
+}
+.container{
+   width: 50%;
+   border: 100px;
+   background-color: aliceblue;
+   justify-content: center;
+  display: flex;
+  height: 300px;
+  border-radius: 20px;
+  align-items: center;
+}
+.carte{
+   display: flex;
+   flex-direction: column;
+   margin-top: 20px;
+   gap: 20px;
+}
+
+#options{
+      width: 250px;
+    height: 30px;
+    border-radius: 10px;
+    border-color: aliceblue;
+    text-align: center;
+    font-weight: bold;
+
+}
+.im{
+        width: 250px;
+    height: 30px;
+    border-radius: 10px;
+    border: none;
+    text-align: center;
+    font-weight: bold
+
+}
+#A{
+   color:#f48fb1d4 ;
+   border-radius: 15px;
+   width: 60px;
+   margin: 0 auto;
+   height: 40px;
+}
+.bigContainer{
+   width: 100%;
+   display: flex;
+   justify-content: center;
+}
+.title{
+   text-align: center;
+   width: 100%;
+}
+

@@ -1,0 +1,37 @@
+body{
+   background-image: url(pexels-jose-espinal-373059-1000633.jpg);
+   background-size: cover;
+     font-family: "Cabin", sans-serif;
+}
+
+#car{
+
+ 
+    color: azure;
+   justify-content: center;
+   width:fit-content;
+   background-color:  #f48fb1d4;
+   border-radius: 8px;
+   margin: 10px auto;
+   font-size: 32px ;
+   font-weight: bold;
+
+  
+  
+}
+#back{
+    width: 30px;
+    height: 30px;
+    background-color: white;
+    margin: 9px;
+  display: flex;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+
+}
+#back img{
+    width: 19px;
+
+}
